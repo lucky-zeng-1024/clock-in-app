@@ -1,0 +1,17 @@
+# .gitpod.yml - GitPod 配置文件
+tasks:
+  - init: |
+      echo '正在设置 NativeScript 开发环境...'
+      npm install -g @nativescript/cli
+      npm install
+    command: |
+      echo '环境准备就绪！'
+      echo '运行命令: ns run android'
+
+# 指定基础镜像（包含 Android SDK）
+image:
+  file: .gitpod.Dockerfile
+
+vscode:
+  extensions:
+    - nativescript.nativescript

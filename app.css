@@ -1,0 +1,190 @@
+/* 应用主样式文件 */
+@import '@nativescript/theme/css/core.css';
+@import '@nativescript/theme/css/default.css';
+
+/* 页面布局 */
+.page {
+    background-color: #f5f5f5;
+}
+
+.action-bar {
+    background-color: #2196F3;
+    color: white;
+}
+
+.action-item {
+    color: white;
+    font-size: 16;
+}
+
+/* 状态容器 */
+.status-container {
+    background-color: white;
+    margin: 20 0;
+    padding: 20;
+    border-radius: 10;
+    border-width: 1;
+    border-color: #e0e0e0;
+}
+
+.status-text {
+    color: #FF5722;
+    font-weight: bold;
+    margin: 10 0;
+}
+
+/* 按钮样式 */
+.btn {
+    margin: 10 0;
+    padding: 15;
+    border-radius: 8;
+    font-size: 16;
+    font-weight: bold;
+}
+
+.btn-primary {
+    background-color: #2196F3;
+    color: white;
+}
+
+.btn-outline {
+    background-color: transparent;
+    border-width: 2;
+    border-color: #2196F3;
+    color: #2196F3;
+}
+
+.btn-active {
+    background-color: #4CAF50;
+    color: white;
+}
+
+.btn:disabled {
+    background-color: #cccccc;
+    color: #666666;
+}
+
+/* 设置容器 */
+.settings-container {
+    background-color: white;
+    margin: 20 0;
+    padding: 20;
+    border-radius: 10;
+    border-width: 1;
+    border-color: #e0e0e0;
+}
+
+.input-field {
+    margin: 15 0;
+}
+
+.input-label {
+    font-size: 16;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 5;
+}
+
+.input {
+    border-width: 1;
+    border-color: #ddd;
+    border-radius: 5;
+    padding: 12;
+    font-size: 16;
+    placeholder-color: #999;
+}
+
+/* 历史记录容器 */
+.history-container {
+    background-color: white;
+    margin: 20 0;
+    padding: 20;
+    border-radius: 10;
+    border-width: 1;
+    border-color: #e0e0e0;
+}
+
+.list-group {
+    margin: 10 0;
+}
+
+.list-group-item {
+    padding: 12;
+    border-bottom-width: 1;
+    border-bottom-color: #f0f0f0;
+    font-size: 14;
+    color: #666;
+}
+
+/* 文本样式 */
+.h1 {
+    font-size: 24;
+    font-weight: bold;
+    color: #333;
+}
+
+.h2 {
+    font-size: 20;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 15;
+}
+
+.p {
+    font-size: 14;
+    color: #666;
+}
+
+.text-center {
+    text-align: center;
+}
+
+/* 间距工具类 */
+.p-20 {
+    padding: 20;
+}
+
+.m-10 {
+    margin: 10;
+}
+
+.mb-10 {
+    margin-bottom: 10;
+}
+
+.mt-10 {
+    margin-top: 10;
+}
+
+/* 响应式设计 */
+@media (min-width: 600) {
+    .settings-container,
+    .status-container,
+    .history-container {
+        margin: 20 40;
+    }
+}
+
+/* 动画效果 */
+.fade-in {
+    animation-name: fadeIn;
+    animation-duration: 0.3s;
+    animation-fill-mode: forwards;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+.pulse {
+    animation-name: pulse;
+    animation-duration: 1s;
+    animation-iteration-count: infinite;
+}
+
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+    100% { transform: scale(1); }
+}

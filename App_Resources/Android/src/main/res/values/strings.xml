@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">打卡提醒</string>
+    <string name="title_activity_kimera">打卡提醒</string>
+    <string name="action_settings">设置</string>
+</resources>

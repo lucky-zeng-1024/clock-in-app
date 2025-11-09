@@ -1,0 +1,30 @@
+# NativeScript 特定文件
+platforms/
+node_modules/
+hooks/
+
+# 构建产物
+*.js.map
+*.ts.map
+
+# 日志文件
+*.log
+npm-debug.log*
+
+# 环境变量文件
+.env
+.env.local
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# IDE 文件
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 临时文件
+tmp/
+temp/

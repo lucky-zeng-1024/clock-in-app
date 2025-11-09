@@ -1,0 +1,55 @@
+<Page xmlns="http://schemas.nativescript.org/tns.xsd" navigatingTo="onNavigatingTo" class="page">
+    <ActionBar title="打卡提醒" class="action-bar">
+        <ActionItem tap="onSettingsTap" ios.position="right" android.position="actionBar">
+            <Label text="设置" class="action-item"/>
+        </ActionItem>
+    </ActionBar>
+    
+    <ScrollView>
+        <StackLayout class="p-20">
+            <!-- 当前状态显示 -->
+            <StackLayout class="status-container" visibility="{{ isReminderActive ? 'visible' : 'collapsed' }}">
+                <Label text="提醒状态" class="h2 text-center"/>
+                <Label text="{{ reminderStatusText }}" class="h1 text-center status-text"/>
+                <Label text="{{ currentTimeText }}" class="p text-center"/>
+            </StackLayout>
+            
+            <!-- 打卡确认按钮 -->
+            <Button text="确认已打卡" tap="onClockInTap" 
+                    class="btn btn-primary btn-active" 
+                    isEnabled="{{ canClockIn }}"
+                    visibility="{{ isReminderActive ? 'visible' : 'collapsed' }}"/>
+            
+            <!-- 提醒设置 -->
+            <StackLayout class="settings-container">
+                <Label text="提醒设置" class="h2"/>
+                
+                <StackLayout class="input-field">
+                    <Label text="开始时间" class="input-label"/>
+                    <TextField text="{{ startTime }}" hint="08:30" 
+                               class="input" editable="{{ !isReminderActive }}"/>
+                </StackLayout>
+                
+                <StackLayout class="input-field">
+                    <Label text="结束时间" class="input-label"/>
+                    <TextField text="{{ endTime }}" hint="08:50" 
+                               class="input" editable="{{ !isReminderActive }}"/>
+                </StackLayout>
+                
+                <Button text="{{ isReminderActive ? '停止提醒' : '启动提醒' }}" 
+                        tap="onToggleReminderTap" 
+                        class="btn {{ isReminderActive ? 'btn-outline' : 'btn-primary' }}"/>
+            </StackLayout>
+            
+            <!-- 打卡记录 -->
+            <StackLayout class="history-container">
+                <Label text="打卡记录" class="h2"/>
+                <ListView items="{{ clockInHistory }}" class="list-group">
+                    <ListView.itemTemplate>
+                        <Label text="{{ $value }}" class="list-group-item"/>
+                    </ListView.itemTemplate>
+                </ListView>
+            </StackLayout>
+        </StackLayout>
+    </ScrollView>
+</Page>

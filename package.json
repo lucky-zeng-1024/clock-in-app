@@ -1,0 +1,37 @@
+{
+  "name": "clock-in-reminder",
+  "main": "app.js",
+  "version": "1.0.0",
+  "author": "ClockIn Developer",
+  "description": "Android clock-in reminder app with persistent notifications",
+  "license": "MIT",
+  "keywords": [
+    "nativescript",
+    "mobile",
+    "android",
+    "reminder",
+    "clock-in"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-repo/clock-in-reminder"
+  },
+  "bugs": {
+    "url": "https://github.com/your-repo/clock-in-reminder/issues"
+  },
+  "scripts": {
+    "start": "ns run android",
+    "build": "ns build android",
+    "debug": "ns debug android",
+    "clean": "ns clean"
+  },
+  "dependencies": {
+    "@nativescript/core": "~8.8.0",
+    "@nativescript/theme": "~3.0.2",
+    "@nativescript/local-notifications": "^6.1.0"
+  },
+  "devDependencies": {
+    "@nativescript/android": "8.8.0",
+    "@nativescript/webpack": "~5.0.0"
+  }
+}
